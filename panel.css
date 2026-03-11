@@ -1,0 +1,28 @@
+#igDownloaderPanel{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  width:380px;
+  max-height:520px;
+  background:#111;
+  color:white;
+  z-index:999999;
+  overflow:auto;
+  border-radius:12px;
+  padding:12px;
+}
+
+.igItem{
+  margin-bottom:12px;
+}
+
+.igItem video,
+.igItem img{
+  width:100%;
+  border-radius:6px;
+}
+
+button{
+  margin:3px;
+  padding:5px 10px;
+}
